@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Save the directory of this file (dotfiles)
+temp=$(realpath "$0")
+BASEDIR=$(dirname "$temp")
+
 # Sway dependencies
 sudo apt-get install \
     meson\
@@ -125,5 +129,5 @@ meson build/
 ninja -C build/
 sudo ninja -C build/ install
 
-
-#/usr/share/wayland-sessions/sway.desktop
+sudo install -vm755 $BASEDIR/sway/start-sway /usr/bin
+sudo install -vm644 $BASEDIR/sway/sway.desktop /usr/share/wayland-sessions/

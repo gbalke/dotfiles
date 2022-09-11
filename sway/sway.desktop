@@ -1,0 +1,6 @@
+[Desktop Entry]
+Version=1.0
+Name=Sway
+Comment=Sway - i3 on Wayland
+Exec=/usr/bin/start-sway
+Type=Application
