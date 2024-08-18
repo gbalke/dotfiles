@@ -99,3 +99,4 @@ fi
 export PATH=$PATH:$HOME/.local/bin
 
 source $HOME/.bash_local
+source $HOME/.cargo/env

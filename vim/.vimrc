@@ -39,7 +39,7 @@ Plugin 'VundleVim/Vundle.vim'
 Plugin 'flazz/vim-colorschemes'
 
 " Fancy autocomplete
-Plugin 'tabnine/YouCompleteMe'
+Plugin 'ycm-core/YouCompleteMe'
 
 " Fancy footer/header
 Plugin 'vim-airline/vim-airline'
@@ -104,7 +104,7 @@ match ExtraWhitespace /\s\+\%#\@<!$/
 " Over line count coloring
 highlight ColorColumn ctermbg=red guibg=red
 "call matchadd('ColorColumn', '\%80v', 100)
-set colorcolumn=80
+set colorcolumn=100
 
 colorscheme molokai
 

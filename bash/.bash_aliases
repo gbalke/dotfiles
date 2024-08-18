@@ -23,3 +23,5 @@ alias google-chrome='google-chrome-stable --touch-devices=32 --force-dark-mode'
 alias google-chrome-stable='google-chrome-stable --touch-devices=32 --force-dark-mode'
 alias spotify='/usr/bin/spotify --force-device-scale-factor=1.5'
 alias logisim='java -jar ~/programs/logisim-generic-2.7.1.jar'
+alias bash_priv="bash --rcfile <(echo '. ~/.bashrc; unset HISTFILE')"
+alias bazel="bazelisk"
