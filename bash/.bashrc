@@ -12,6 +12,9 @@ esac
 # See bash(1) for more options
 HISTCONTROL=ignoreboth
 
+# Write immediately for every bash command.
+export PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
+
 # append to the history file, don't overwrite it
 shopt -s histappend
 
@@ -97,6 +100,7 @@ if ! shopt -oq posix; then
 fi
 
 export PATH=$PATH:$HOME/.local/bin
+export PATH=$PATH:$HOME/bin
 
 source $HOME/.bash_local
 source $HOME/.cargo/env
@@ -104,3 +108,8 @@ source $HOME/.cargo/env
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+. "$HOME/.cargo/env"
+
+export STM32_PRG_PATH=/home/greg/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin
+
+eval "$(direnv hook bash)"

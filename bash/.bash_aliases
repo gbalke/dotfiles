@@ -25,3 +25,5 @@ alias spotify='/usr/bin/spotify --force-device-scale-factor=1.5'
 alias logisim='java -jar ~/programs/logisim-generic-2.7.1.jar'
 alias bash_priv="bash --rcfile <(echo '. ~/.bashrc; unset HISTFILE')"
 alias bazel="bazelisk"
+alias mp="cd ~/projects/monopi"
+alias precommit-range="!f() { git rebase -x 'pre-commit run --from-ref HEAD~ --to-ref HEAD' \"$1\"; }; f" 

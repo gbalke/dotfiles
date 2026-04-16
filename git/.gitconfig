@@ -1,6 +1,6 @@
 [user]
-  email = gbalke@berkeley.edu
+  email = greg@physicalintelligence.company
   name = Greg Balke
 
 [core]
-  editor=vim
+  editor=nvim
